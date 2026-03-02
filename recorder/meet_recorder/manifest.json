@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Doctors' Assistant",
+  "version": "1.0",
+  "description": "Records tab audio and sends to backend.",
+  "permissions": ["tabCapture", "offscreen", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+  {
+    "matches": ["https://meet.google.com/*"],
+    "js": ["content_ui.js"]
+  }
+]
+}
