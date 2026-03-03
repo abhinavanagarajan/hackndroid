@@ -11,6 +11,9 @@
   "dependencies": {
     "@clerk/nextjs": "^6.31.8",
     "@google/generative-ai": "^0.24.1",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.5.0",
+    "@react-three/xr": "^6.6.29",
     "@types/uuid": "^10.0.0",
     "framer-motion": "^12.23.12",
     "lucide-react": "^0.542.0",
